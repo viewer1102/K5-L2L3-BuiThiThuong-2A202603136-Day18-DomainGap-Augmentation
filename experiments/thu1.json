@@ -1,0 +1,10 @@
+{
+  "note": "Thử thêm 200 ảnh CARLA để xem AP50 trên ảnh thật có tăng không.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
